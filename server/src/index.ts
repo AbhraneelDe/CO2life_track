@@ -1,6 +1,7 @@
 import express from 'express';
 import cors from 'cors';
 import { initDb, query, run, get } from './db';
+import path from 'path';
 
 const app = express();
 const PORT = process.env.PORT || 3001;
@@ -247,3 +248,11 @@ app.get('/api/trends', async (req, res) => {
     res.status(500).json({ error: error.message });
   }
 });
+
+// 9. Serve static assets in production
+if (process.env.NODE_ENV === 'production') {
+  app.use(express.static(path.join(__dirname, '../../client/dist')));
+  app.get('*', (req, res) => {
+    res.sendFile(path.join(__dirname, '../../client/dist/index.html'));
+  });
+}
