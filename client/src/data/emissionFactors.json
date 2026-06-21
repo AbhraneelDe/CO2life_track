@@ -1,0 +1,26 @@
+{
+  "transport": {
+    "car_petrol_km": 0.170,
+    "car_diesel_km": 0.165,
+    "car_electric_km": 0.050,
+    "bus_km": 0.100,
+    "train_km": 0.035,
+    "flight_short_haul_km": 0.150,
+    "flight_long_haul_km": 0.190
+  },
+  "home_energy": {
+    "electricity_kwh_grid_avg": 0.350,
+    "natural_gas_kwh": 0.183
+  },
+  "food": {
+    "diet_meat_heavy_annual": 3000,
+    "diet_average_annual": 2200,
+    "diet_vegetarian_annual": 1500,
+    "diet_vegan_annual": 1000
+  },
+  "consumption": {
+    "shopping_low_annual": 500,
+    "shopping_average_annual": 1500,
+    "shopping_high_annual": 3000
+  }
+}

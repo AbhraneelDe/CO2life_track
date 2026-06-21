@@ -1,0 +1,31 @@
+# Dependency folders
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Production builds
+client/dist/
+server/dist/
+dist/
+
+# Database files (local dev SQLite)
+server/database.sqlite
+*.db
+*.sqlite
+
+# Environment variables & secrets
+.env
+.env.*
+.env.local
+
+# Logs and system artifacts
+*.log
+npm-debug.log*
+.system_generated/
+.gemini/
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
